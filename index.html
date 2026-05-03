@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Texas CS & AI Atlas — Your Guide to Top Programs</title>
+<meta name="description" content="The fun, no-BS guide to Computer Science and AI programs at top Texas universities.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="scroll-progress"></div>
+<div class="cursor-glow"></div>
+<div class="cursor-dot"></div>
+
+<canvas id="shader-bg"></canvas>
+
+<div class="blob-bg">
+<div class="blob blob-1"></div>
+<div class="blob blob-2"></div>
+<div class="blob blob-3"></div>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+<div class="hero-badge"><span class="wave">👋</span> Hey future CS major!</div>
+<h1>Your AI Future<br><span class="pop">Starts in Texas</span></h1>
+<p class="subtext">The interactive guide to CS & AI programs at Texas's top universities. Real stats, real talk, zero fluff. 🚀</p>
+<div class="hero-buttons">
+<a href="#cards" class="btn-primary">🎴 See the Cards</a>
+<a href="#roi" class="btn-ghost">💰 Show Me the Money</a>
+</div>
+<div class="hero-stats">
+<div class="hero-stat"><div class="num" data-count="7" data-suffix="+">0</div><div class="label">Top Schools</div></div>
+<div class="hero-stat"><div class="num" data-count="114620" data-prefix="$">0</div><div class="label">Highest Avg Salary</div></div>
+<div class="hero-stat"><div class="num" data-count="82" data-suffix="%">0</div><div class="label">Rice Grads Debt-Free</div></div>
+</div>
+</section>
+
+<!-- ===== MAP ===== -->
+<section class="map-section" id="map">
+<div class="container">
+<span class="tag rv">🗺️ Tech Hubs</span>
+<h2 class="stitle rv">Three Hubs,<br>One <span class="pop">Big State</span></h2>
+<p class="sdesc rv">Texas has 3 distinct tech ecosystems. Each shapes its universities differently.</p>
+<div class="map-wrap rv">
+<div class="map-visual">
+<svg viewBox="0 0 600 560" xmlns="http://www.w3.org/2000/svg">
+<path class="tx-fill" d="M226.2,20.0 L303.6,20.0 L303.6,113.2 L306.9,112.6 L316.5,121.8 L321.6,120.3 L335.2,120.8 L338.2,130.0 L346.9,129.5 L356.2,133.7 L364.7,133.2 L368.2,137.1 L373.5,132.6 L381.7,134.7 L385.2,140.0 L391.3,140.8 L394.6,147.4 L402.1,141.1 L412.1,144.7 L415.9,148.7 L420.8,146.8 L424.3,152.9 L435.0,142.1 L438.1,147.6 L447.4,147.6 L456.3,151.1 L459.6,155.3 L468.0,147.9 L477.1,145.5 L481.3,148.2 L491.4,143.4 L493.7,146.1 L504.7,146.3 L507.5,142.1 L518.5,146.8 L522.7,152.4 L539.1,157.6 L543.5,162.1 L551.9,159.7 L558.0,161.8 L558.0,187.4 L558.0,236.6 L567.4,247.1 L567.6,257.6 L579.3,277.1 L580.0,287.4 L575.6,299.7 L571.3,304.7 L572.8,311.3 L569.7,316.3 L573.0,325.5 L562.9,342.6 L566.7,347.4 L559.7,347.6 L537.4,354.2 L529.5,350.5 L528.1,342.6 L522.5,348.2 L518.5,346.8 L516.4,353.7 L520.8,356.6 L521.5,365.5 L513.6,375.0 L500.7,386.8 L475.0,399.5 L472.4,397.4 L464.7,400.5 L464.5,397.6 L454.0,399.7 L449.1,393.7 L446.0,395.0 L457.2,407.4 L449.1,411.3 L441.3,408.9 L440.2,417.6 L430.6,426.6 L420.8,443.2 L414.5,460.5 L409.8,459.2 L408.6,465.5 L413.5,463.9 L411.2,476.6 L407.9,477.1 L407.7,484.2 L411.6,488.2 L412.8,502.6 L417.5,507.6 L418.7,516.8 L422.4,525.0 L409.3,530.0 L403.9,523.7 L393.9,521.3 L380.6,521.8 L369.1,513.9 L360.4,513.2 L353.9,506.8 L345.0,504.7 L338.9,498.7 L335.0,484.2 L327.2,475.5 L328.2,468.2 L324.7,460.3 L325.8,453.4 L320.5,445.8 L316.0,445.0 L308.8,438.2 L306.4,429.5 L300.1,421.6 L291.0,415.0 L286.6,400.5 L282.3,396.6 L276.7,385.0 L274.9,375.5 L269.5,368.7 L260.4,362.6 L258.3,358.4 L249.8,354.7 L243.3,344.2 L224.6,341.8 L213.4,342.4 L203.8,338.7 L201.7,343.7 L191.4,345.3 L183.7,355.3 L179.0,371.3 L176.4,371.6 L170.6,381.1 L163.6,381.3 L153.0,373.9 L126.6,362.1 L121.5,355.8 L111.2,349.7 L103.9,336.1 L103.5,323.7 L96.2,313.7 L94.6,305.0 L89.9,299.5 L73.3,291.3 L64.4,280.3 L57.2,276.3 L49.5,266.8 L38.7,261.8 L31.2,249.2 L24.9,246.6 L20.0,241.1 L21.2,236.3 L172.7,236.3 L172.7,188.2 L173.6,139.5 L173.9,20.0 L175.5,20.0 Z"/>
+<g class="hub-pin" data-hub="austin"><circle class="ring" cx="400" cy="320" r="13" fill="none" stroke="#ff8c42" stroke-width="2"/><circle cx="400" cy="320" r="8" fill="#ff8c42"/><text x="400" y="350" text-anchor="middle" fill="#ff8c42" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">Austin</text></g>
+<g class="hub-pin" data-hub="dallas"><circle class="ring" cx="440" cy="199" r="13" fill="none" stroke="#ffb347" stroke-width="2"/><circle cx="440" cy="199" r="8" fill="#ffb347"/><text x="440" y="229" text-anchor="middle" fill="#ffb347" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">Dallas</text></g>
+<g class="hub-pin" data-hub="houston"><circle class="ring" cx="501" cy="344" r="13" fill="none" stroke="#ff6f3c" stroke-width="2"/><circle cx="501" cy="344" r="8" fill="#ff6f3c"/><text x="501" y="374" text-anchor="middle" fill="#ff6f3c" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">Houston</text></g>
+</svg>
+</div>
+<div class="hub-cards">
+<div class="hub-card" data-hub="austin">
+<h4><span class="dot" style="background:#ff8c42"></span> Silicon Hills — Austin</h4>
+<p>Consumer tech & startups. Home to UT Austin, Dell, Tesla, Apple, Meta. If you want startup culture + foundational ML research.</p>
+</div>
+<div class="hub-card" data-hub="dallas">
+<h4><span class="dot" style="background:#ffb347"></span> Telecom Corridor — Dallas</h4>
+<p>Enterprise & defense. UTD, SMU, UNT territory. AT&T, Raytheon, Texas Instruments. Corporate AI pipelines and stable careers.</p>
+</div>
+<div class="hub-card" data-hub="houston">
+<h4><span class="dot" style="background:#ff6f3c"></span> Energy & Medical — Houston</h4>
+<p>Energy, aerospace & biomedical. Rice + UH turf. Texas Medical Center, NASA, oil & gas ML. Apply AI to massive real-world problems.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ===== TRADING CARDS ===== -->
+<section class="cards-section" id="cards">
+<div class="container">
+<span class="tag rv">🎴 The Lineup</span>
+<h2 class="stitle rv">University <span class="pop">Trading Cards</span></h2>
+<p class="sdesc rv">Click any card to flip it. Tilt your mouse for the ✨ 3D effect ✨</p>
+<div class="cards-grid">
+
+<!-- UT Austin -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#bf5700,#ff8c00)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=utexas.edu&sz=128" alt="UT Austin">
+<span class="hub-tag" style="color:#ff8c00">Silicon Hills — Austin</span>
+<h3>UT Austin</h3>
+<p class="vibe">The flagship titan. Top-10 nationally, campus-wide "Year of AI," and grads pulling $114k avg. If you can survive the admissions gauntlet.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">📊</span><div><span class="stat-label">SAT</span><span class="stat-val">Avg <strong>1355</strong> (M 610-760, RW 620-720)</span></div></div>
+<div class="stat-row"><span class="stat-icon">🎯</span><div><span class="stat-label">GPA</span><span class="stat-val">Competitive: <strong>3.83+ unweighted</strong></span></div></div>
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">In-state <strong>$11,688</strong> · OOS <strong>$44,908</strong></span></div></div>
+<div class="stat-row"><span class="stat-icon">💼</span><div><span class="stat-label">Salary</span><span class="stat-val"><strong>$114,620</strong> avg · Top 25% earn $145k+</span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">Top 6% auto-admit does NOT guarantee CS. Hyper-competitive.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Labs</span><span class="stat-val">Machine Learning Lab, Good Systems, Texas Robotics</span></div></div>
+</div>
+</div></div>
+
+<!-- Rice -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#003DA5,#5B9BD5)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=rice.edu&sz=128" alt="Rice">
+<span class="hub-tag" style="color:#5B9BD5">Energy & Medical — Houston</span>
+<h3>Rice University</h3>
+<p class="vibe">Elite, intimate, biomedical-focused. 6:1 student-faculty ratio and 82% graduate debt-free. The anti-mega-university.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">📊</span><div><span class="stat-label">SAT</span><span class="stat-val">Avg <strong>1535</strong> (M 770-800, RW 740-770)</span></div></div>
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">Sticker: <strong>$63,799</strong> (see Rice Investment)</span></div></div>
+<div class="stat-row"><span class="stat-icon">💼</span><div><span class="stat-label">Salary</span><span class="stat-val">MBA avg <strong>$163,000</strong></span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">Ultra selective. HS precalc, chem, physics required.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Labs</span><span class="stat-val">Ken Kennedy Inst., D2K Lab, Trustworthy AI</span></div></div>
+<div class="stat-row"><span class="stat-icon">🏠</span><div><span class="stat-label">Vibe</span><span class="stat-val">Oxford-style colleges, no Greek life, HackRice</span></div></div>
+</div>
+</div></div>
+
+<!-- Texas A&M -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#500000,#8C2332)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=tamu.edu&sz=128" alt="Texas A&M">
+<span class="hub-tag" style="color:#8C2332">College Station</span>
+<h3>Texas A&amp;M</h3>
+<p class="vibe">Massive scale, defense-focused, brutal freshman ETAM gauntlet. Traditions run deep — so does the engineering.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">📊</span><div><span class="stat-label">SAT</span><span class="stat-val">Middle 50%: <strong>1160–1390</strong></span></div></div>
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">CS differential: <strong>+$19.30/credit hr</strong> above base</span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">ETAM Crucible</span><span class="stat-val">Need <strong>3.75 GPA</strong> in freshman weed-outs for guaranteed CS. Below = lottery.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Labs</span><span class="stat-val">TAMIDS, SPARTA Lab (defense ML), AGGIES Lab (cyber AI), AI in Business minor</span></div></div>
+<div class="stat-row"><span class="stat-icon">🎮</span><div><span class="stat-label">Culture</span><span class="stat-val">TAMUhack (800+), HowdyHack, AAIS, Kaggle comps</span></div></div>
+</div>
+</div></div>
+
+<!-- UTD -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#C75B12,#008542)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=utdallas.edu&sz=128" alt="UT Dallas">
+<span class="hub-tag" style="color:#C75B12">Telecom Corridor — Dallas</span>
+<h3>UT Dallas</h3>
+<p class="vibe">The ROI king. 1 in 7 students = CS. Deep corporate pipeline to Amazon, Google, TI. Minimal debt, max career output.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">📊</span><div><span class="stat-label">Debt</span><span class="stat-val">Only <strong>36%</strong> carry debt (vs 71% national avg!)</span></div></div>
+<div class="stat-row"><span class="stat-icon">🎓</span><div><span class="stat-label">Scholarship</span><span class="stat-val"><strong>AES</strong> auto-considered · Summer discount $750</span></div></div>
+<div class="stat-row"><span class="stat-icon">💼</span><div><span class="stat-label">Salary</span><span class="stat-val">BS <strong>$58,967</strong> · MS <strong>$91,468</strong> · MSFT: $152k pkg</span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">5x growth in a decade — massive program can feel impersonal. You hustle.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Labs</span><span class="stat-val">CAIML center, NLP, Explainable AI, HackAI, ML Mondays</span></div></div>
+</div>
+</div></div>
+
+<!-- UH -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#C8102E,#FF5C5C)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=uh.edu&sz=128" alt="U of Houston">
+<span class="hub-tag" style="color:#FF5C5C">Energy & Medical — Houston</span>
+<h3>U of Houston</h3>
+<p class="vibe">Accessible powerhouse in the nation's 4th-largest city. Fixed tuition lock, energy-sector AI, crystal-clear admissions.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">📊</span><div><span class="stat-label">Admissions</span><span class="stat-val">Top 25%: <strong>1170 SAT or 3.70</strong> · 2nd: 1220 or 3.80</span></div></div>
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">In-state <strong>$11,888</strong> · OOS $27,926 · <strong>4-Year Fixed Rate!</strong></span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">Emerging research status — less brand recognition than UT/A&M for now.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Path</span><span class="stat-val">MS Engineering Data Science & AI, computational biomedicine, CV</span></div></div>
+</div>
+</div></div>
+
+<!-- SMU -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#0033A0,#4A90D9)"></div>
+<img class="school-logo" src="https://www.google.com/s2/favicons?domain=smu.edu&sz=128" alt="SMU">
+<span class="hub-tag" style="color:#4A90D9">Telecom Corridor — Dallas</span>
+<h3>SMU</h3>
+<p class="vibe">Premium private boutique. 9:1 ratio, AT&T-backed AI ethics lab, direct Dallas finance & tech pipeline.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">MS CS: ~<strong>$20,571/yr</strong> · Credits $1,350–$1,740/hr</span></div></div>
+<div class="stat-row"><span class="stat-icon">💼</span><div><span class="stat-label">Salary</span><span class="stat-val">MS CS avg <strong>$102,276</strong></span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">High sticker price. Worth it for mentorship + Dallas network.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Labs</span><span class="stat-val">AT&T Center for Virtualization, ISaBEL (AI Ethics & Bias), Pangiam collab</span></div></div>
+</div>
+</div></div>
+
+<!-- UNT -->
+<div class="tcard rv"><div class="tcard-inner">
+<div class="tcard-front">
+<div class="accent-bar" style="background:linear-gradient(90deg,#00853E,#66CC99)"></div>
+<img class="school-logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/University_of_North_Texas_wordmark.svg/500px-University_of_North_Texas_wordmark.svg.png" alt="UNT">
+<span class="hub-tag" style="color:#66CC99">DFW Metro — Denton</span>
+<h3>UNT</h3>
+<p class="vibe">The hidden gem 💎 Only standalone MS in AI in Texas. Ultra-affordable + $450M annual financial aid.</p>
+<span class="flip-cta">↻ Tap for stats</span>
+</div>
+<div class="tcard-back">
+<div class="stat-row"><span class="stat-icon">💰</span><div><span class="stat-label">Tuition</span><span class="stat-val">TX resident grad: ~<strong>$8,700/yr</strong> · OOS $460–$478/cr hr</span></div></div>
+<div class="stat-row"><span class="stat-icon">🎓</span><div><span class="stat-label">Unique</span><span class="stat-val"><strong>Only standalone MS in AI in Texas!</strong></span></div></div>
+<div class="stat-row"><span class="stat-icon">🚀</span><div><span class="stat-label">Fast Track</span><span class="stat-val">Combined <strong>BS/MS track</strong> for high performers</span></div></div>
+<div class="stat-row catch-row"><span class="stat-icon">⚠️</span><div><span class="stat-label">The Catch</span><span class="stat-val">Smaller research footprint. Trade prestige for specialization + affordability.</span></div></div>
+<div class="stat-row"><span class="stat-icon">🤖</span><div><span class="stat-label">AI Focus</span><span class="stat-val">Autonomous systems, biomedical AI, big data ML</span></div></div>
+</div>
+</div></div>
+
+</div></div>
+</section>
+<!-- ===== COST vs ROI ===== -->
+<section class="roi-section" id="roi">
+<div class="container">
+<span class="tag rv">💸 Show Me The Money</span>
+<h2 class="stitle rv">Cost vs. <span class="pop">ROI</span></h2>
+<p class="sdesc rv">Where your dollar goes furthest — tuition in vs. salary out.</p>
+
+<div class="toggle-wrap rv">
+<button class="toggle-btn on" data-t="v-salary">💼 Starting Salary</button>
+<button class="toggle-btn" data-t="v-tuition">🏫 In-State Tuition</button>
+</div>
+
+<div class="chart-box rv">
+<div class="chart-view" id="v-salary">
+<h3>💼 Avg Starting Salary — CS/AI Grads</h3>
+<div class="bar-row"><span class="bar-name">Rice</span><div class="bar-track"><div class="bar-fill bf-orange" data-w="100%" style="width:0">$163,000</div></div></div>
+<div class="bar-row"><span class="bar-name">UT Austin</span><div class="bar-track"><div class="bar-fill bf-tangerine" data-w="70%" style="width:0">$114,620</div></div></div>
+<div class="bar-row"><span class="bar-name">SMU</span><div class="bar-track"><div class="bar-fill bf-pink" data-w="63%" style="width:0">$102,276</div></div></div>
+<div class="bar-row"><span class="bar-name">UTD (MS)</span><div class="bar-track"><div class="bar-fill bf-coral" data-w="56%" style="width:0">$91,468</div></div></div>
+<div class="bar-row"><span class="bar-name">TX State</span><div class="bar-track"><div class="bar-fill bf-mint" data-w="43%" style="width:0">$70,906</div></div></div>
+<div class="bar-row"><span class="bar-name">UTD (BS)</span><div class="bar-track"><div class="bar-fill bf-yellow" data-w="36%" style="width:0">$58,967</div></div></div>
+</div>
+<div class="chart-view" id="v-tuition" style="display:none">
+<h3>🏫 Annual In-State Tuition & Fees</h3>
+<div class="bar-row"><span class="bar-name">Rice*</span><div class="bar-track"><div class="bar-fill bf-orange" data-w="100%" style="width:0">$63,799</div></div></div>
+<div class="bar-row"><span class="bar-name">SMU</span><div class="bar-track"><div class="bar-fill bf-pink" data-w="32%" style="width:0">~$20,571</div></div></div>
+<div class="bar-row"><span class="bar-name">UH</span><div class="bar-track"><div class="bar-fill bf-coral" data-w="19%" style="width:0">$11,888</div></div></div>
+<div class="bar-row"><span class="bar-name">UT Austin</span><div class="bar-track"><div class="bar-fill bf-tangerine" data-w="18%" style="width:0">$11,688</div></div></div>
+<div class="bar-row"><span class="bar-name">UNT</span><div class="bar-track"><div class="bar-fill bf-mint" data-w="14%" style="width:0">~$8,700</div></div></div>
+</div>
+</div>
+
+<div class="rice-box rv">
+<div class="rice-header">
+  <span class="rice-icon">🦉</span>
+  <div>
+    <h3>The Rice Investment</h3>
+    <p class="rice-sub">Don't Panic at the Price Tag! <strong>82% graduate debt-free</strong> thanks to ~$160M in grant aid.</p>
+  </div>
+</div>
+<div class="rice-tiers">
+<div class="rice-tier"><span class="inc">Income &lt; $75k</span><span class="aid">Full Tuition +<br>Room & Board</span></div>
+<div class="rice-tier"><span class="inc">$75k &ndash; $140k</span><span class="aid">Full Tuition<br>Covered</span></div>
+<div class="rice-tier"><span class="inc">$140k &ndash; $200k</span><span class="aid">Half Tuition<br>Covered</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ===== SURVIVAL GUIDE ===== -->
+<section class="guide-section" id="guide">
+<div class="container">
+<span class="tag rv">🗺️ The Playbook</span>
+<h2 class="stitle rv">Admissions <span class="pop">Survival Guide</span></h2>
+<p class="sdesc rv">Your step-by-step cheat sheet. Follow this and you'll be way ahead of the curve.</p>
+<div class="timeline">
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 01</span>
+<h4>🏗️ Freshman–Soph: Build Your Base</h4>
+<p>Take the hardest math & science available — AP Calc, AP CS, AP Physics. GPA matters big: UT wants 3.83+ unweighted, A&M's ETAM needs 3.75 in college.</p>
+</div></div>
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 02</span>
+<h4>🚀 Junior Year: Go Beyond Grades</h4>
+<p>Competitive programming, research projects, GitHub repos, hackathons. Turing Scholars rejects 85% of valedictorians — they want CS DEPTH.</p>
+<div class="warn">⚠️ Extracurriculars > class rank. Competitive programming + research beats a 4.0 with zero CS involvement.</div>
+</div></div>
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 03</span>
+<h4>📝 Summer Before Senior: Lock Test Scores</h4>
+<p>UT CS admits typically score upper 1400s–1500s. Rice averages 1535. Aim high, retake if needed — this is worth the grind.</p>
+</div></div>
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 04</span>
+<h4>🎯 Senior Fall: Apply Smart, Not Just Hard</h4>
+<p>Apply to a MIX — reach (UT, Rice), match (A&M, SMU), safety (UTD, UNT, UH). Check UTD's AES scholarship and UH's fixed tuition lock.</p>
+<div class="warn">⚠️ Auto-admit ≠ your major! UT's Top 6% gets you INTO the university — NOT into CS. Know the difference.</div>
+</div></div>
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 05</span>
+<h4>🔄 Consider the Transfer Path</h4>
+<p>UT Austin transfer = 24+ hours, strong GPA (well above 3.0), completed Calc + intro CS. Community colleges like Houston CC are legit launchpads.</p>
+</div></div>
+
+<div class="tl-item"><div class="dot"></div><div class="step-box">
+<span class="step-num">STEP 06</span>
+<h4>⚡ Pre-College Power Moves</h4>
+<p>Clark Scholars @ Texas Tech — fully funded 7-week research. BetterMind Labs AI/ML internship = real GitHub portfolio. ESA Foundation gives $10k for game dev scholarships.</p>
+</div></div>
+
+</div></div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<section class="marquee-section">
+<div class="marquee-label"><span class="tag">🎉 Student Life & Hackathons</span></div>
+<div class="marquee-track">
+<span class="mq-item">🍚 HackRice — 400+ hackers</span>
+<span class="mq-item">👍 TAMUhack — 800+ builders</span>
+<span class="mq-item">🤠 HowdyHack — Beginner-friendly</span>
+<span class="mq-item">🤖 HackAI @ UTD</span>
+<span class="mq-item">🧠 UT Austin Year of AI</span>
+<span class="mq-item">👩‍💻 CSters @ Rice</span>
+<span class="mq-item">📱 RiceApps — Community Software</span>
+<span class="mq-item">🎯 Aggie AI Society</span>
+<span class="mq-item">💡 ML Mondays @ UTD</span>
+<span class="mq-item">🏆 Aggie Competitive Programming</span>
+<span class="mq-item">📊 Aggie Data Science Club</span>
+<span class="mq-item">🍚 HackRice — 400+ hackers</span>
+<span class="mq-item">👍 TAMUhack — 800+ builders</span>
+<span class="mq-item">🤠 HowdyHack — Beginner-friendly</span>
+<span class="mq-item">🤖 HackAI @ UTD</span>
+<span class="mq-item">🧠 UT Austin Year of AI</span>
+<span class="mq-item">👩‍💻 CSters @ Rice</span>
+<span class="mq-item">📱 RiceApps — Community Software</span>
+<span class="mq-item">🎯 Aggie AI Society</span>
+<span class="mq-item">💡 ML Mondays @ UTD</span>
+<span class="mq-item">🏆 Aggie Competitive Programming</span>
+<span class="mq-item">📊 Aggie Data Science Club</span>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+<p>Built with 💛 for future Texas CS & AI students</p>
+<p>All data sourced from institutional research — zero invented stats.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
